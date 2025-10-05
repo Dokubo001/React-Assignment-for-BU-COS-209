@@ -1,0 +1,11 @@
+import React from "react";
+function Contact(){
+    return(
+        <section>
+            <h2> Contact Us</h2>
+            <p>This is the Contact section.</p>
+            <p>Available 24/7</p>
+        </section>
+    );
+}
+exoport default Contact;
